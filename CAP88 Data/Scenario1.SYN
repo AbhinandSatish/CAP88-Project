@@ -1,0 +1,154 @@
+                                C A P 8 8 - P C                                                                                                                                                        
+                                                                                                                                                                                                       
+                                 Version 4.1                                                                                                                                                           
+                                                                                                                                                                                                       
+                                                                                                                                                                                                       
+                   Clean Air Act Assessment Package - 1988                                                                                                                                             
+                                                                                                                                                                                                       
+                                                                                                                                                                                                       
+                                                                                                                                                                                                       
+                        S Y N O P S I S   R E P O R T                                                                                                                                                  
+                                                                                                                                                                                                       
+                       Non-Radon Individual Assessment                                                                                                                                                 
+                            Sat Nov  1 22:54:11 2025                                                                                                                                                   
+                                                                                                                                                                                                       
+                                                                                                                                                                                                       
+                                                                                                                                                                                                       
+        Facility:  RPI LINAC                                                                                                                                                                           
+         Address:  NES Building                                                                                                                                                                        
+            City:  Troy                                                                                                                                                                                
+           State:  NY          Zip:  12180                                                                                                                                                             
+                                                                                                                                                                                                       
+                                                                                                                                                                                                       
+        Source Category:  Single Stack                                                                                                                                                                 
+            Source Type:  Stack                                                                                                                                                                        
+          Emission Year:  2025                                                                                                                                                                         
+         DOSE Age Group:  Adult                                                                                                                                                                        
+                                                                                                                                                                                                       
+        Comments:                                                                                                                                                                                      
+                                                                                                                                                                                                       
+                                                                                                                                                                                                       
+
+
+                     Effective Dose Equivalent
+                               (mrem)
+                ___________________________________
+
+                              9.54E+01
+                ___________________________________
+
+
+        At This Location:    260 Meters North          
+ Dataset Name:  Scenario 1.DAT                                                                                                                                                                         
+ Dataset Date:  Nov 1, 2025 10:53 PM                                                                                                                                                                   
+    Wind File:  C:\Users\abhin\OneDrive\Documents\CAP88\Wind Files\ALB0523.WND                                                                                                                         
+ Sat Nov  1 22:54:11 2025                                       SYNOPSIS
+                                                               Page    1
+
+
+                   MAXIMALLY EXPOSED INDIVIDUAL
+
+
+        Location Of The Individual:    260 Meters North          
+        Lifetime Fatal Cancer Risk:          7.87E-05
+
+
+
+                   ORGAN DOSE EQUIVALENT SUMMARY
+               (RN-222 Working Level Calculations Excluded)
+
+
+                                        Dose
+                                     Equivalent
+                      Organ            (mrem)
+                      _____          __________
+
+                      Adrenals        2.28E+00
+                      UB_Wall         2.37E+00
+                      Bone_Sur        5.12E+00
+                      Brain           2.84E+00
+                      Breasts         3.00E+00
+                      St_Wall         3.38E+00
+                      SI_Wall         2.66E+00
+                      ULI_Wall        2.47E+00
+                      LLI_Wall        2.30E+00
+                      Kidneys         6.64E+00
+                      Liver           2.64E+00
+                      Muscle          2.66E+00
+                      Ovaries         2.27E+00
+                      Pancreas        2.24E+00
+                      R_Marrow        2.76E+00
+                      Skin            6.25E+00
+                      Spleen          2.52E+00
+                      Testes          2.69E+00
+                      Thymus          2.57E+00
+                      Thyroid         2.74E+00
+                      GB_Wall         2.30E+00
+                      Ht_Wall         2.43E+00
+                      Uterus          2.22E+00
+                      ET_Reg          1.26E+03
+                      Lung            5.13E+02
+
+                      Effectiv        9.54E+01
+
+
+                   RADIONUCLIDE EMISSIONS DURING THE YEAR 2025
+
+                       Source
+                         #1    TOTAL
+Nuclide Type    Size   Ci/y    Ci/y
+_______ _____ _______ _______ _______
+
+Rn-222    B     0.000 1.0E+03 1.0E+03
+Pb-214    M     1.000 1.0E+03 1.0E+03
+Po-218    B     0.000 1.0E+03 1.0E+03
+Po-214    B     0.000 1.0E+03 1.0E+03
+Bi-214    M     1.000 1.0E+03 1.0E+03
+
+
+
+                   SITE INFORMATION
+
+                         Temperature:   10.000 degrees C
+                       Precipitation:  100.000 cm/y
+                       Humidity:         8.000 g/cu m
+                       Mixing Height:   1000.0 m
+ Sat Nov  1 22:54:11 2025                                       SYNOPSIS
+                                                               Page    2
+
+
+                   SOURCE INFORMATION
+
+
+    Source Number:    1
+                   _______
+
+ Stack Height (m):   10.00
+     Diameter (m):    1.00
+
+  Plume Rise
+   Momentum (m/s):   30.00
+   (Exit Velocity)
+
+
+
+            ADJUSTED AGRICULTURAL DATA
+
+                                          Vegetable    Milk     Meat
+                                          _________    ______   ______
+
+                Fraction Home Produced:      1.0000    1.0000   1.0000
+         Fraction From Assessment Area:      0.0000    0.0000   0.0000
+                     Fraction Imported:      0.0000    0.0000   0.0000
+
+
+                  Food Arrays were not generated for this run.
+                             Default Values used.
+
+
+  DISTANCES (M) USED FOR MAXIMUM INDIVIDUAL ASSESSMENT
+
+
+        20      40      60      80     100     120     140
+       160     180     200     220     240     260     280
+       300     320     340     360     380     400
